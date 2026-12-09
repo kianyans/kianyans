@@ -1,21 +1,16 @@
-## Hi, I'm Kian 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <img alt="kianyans@github: Monash University, BIT Applied Cybersecurity, Year 2" src="light_mode.svg">
+</picture>
 
-Applied Cybersecurity student at **Monash University**, working towards **cloud security engineering** in Singapore.
-I learn by building — this profile documents the homelab and security projects I build from scratch.
+### Projects
 
-### 🔨 Projects
+| Project | What it is |
+|---|---|
+| [**nimbus**](https://github.com/kianyans/nimbus) | My Proxmox homelab, built and hardened from scratch, with a live ESP32 status display |
+| **bot-signalman** | AI agent for the homelab, with enforced and tested guardrails |
+| **aws-cloud-security** | Secure AWS environment in Terraform, with policy-as-code checks |
+| **ad-purple-team** | Active Directory lab: attack, then detect |
+| **computah** | Gesture-controlled smart mirror |
 
-| Project | What it is | Status |
-|---|---|---|
-| [**nimbus-homelab**](https://github.com/kianyans/nimbus-homelab) | Proxmox homelab built and hardened from scratch — 2FA, key-only SSH, segmented lab network, monitoring | 🟢 In progress |
-| [**nimbus-display**](https://github.com/kianyans/nimbus-display) | ESP32 + OLED showing a live CPU graph of my server, auto-recovering with systemd | ✅ Working |
-
-*Coming next: an AI agent for my homelab with enforced guardrails, an AWS cloud security project in Terraform, and an Active Directory attack-and-detection lab.*
-
-### 📚 Currently learning
-- **AWS Solutions Architect – Associate** (studying)
-- Linux administration, networking and hardening
-- Infrastructure as Code (Terraform), Docker
-
-### 🧰 Tools I've used
-Proxmox · Linux (Debian/Ubuntu) · Bash · systemd · SSH · Git · Arduino/C++ (ESP32) · AWS (learning)
+[LinkedIn](https://www.linkedin.com/in/kian-yan-n-b03a0b3b4/)

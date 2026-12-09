@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="654" viewBox="0 0 540 654" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15">
+<rect x="0.5" y="0.5" width="539" height="653" rx="14" fill="#0d1117" stroke="#484f58" stroke-opacity="0.4"/>
+<text x="30" y="40" xml:space="preserve"><tspan fill="#3fb950" font-weight="bold">kianyans@github </tspan><tspan fill="#484f58">----------------------------------</tspan></text>
+<text x="30" y="62" xml:space="preserve"><tspan fill="#ffa657">Host:</tspan><tspan fill="#484f58"> .......................... </tspan><tspan fill="#79c0ff">Monash University</tspan></text>
+<text x="30" y="84" xml:space="preserve"><tspan fill="#ffa657">Kernel:</tspan><tspan fill="#484f58"> ............... </tspan><tspan fill="#79c0ff">BIT, Applied Cybersecurity</tspan></text>
+<text x="30" y="106" xml:space="preserve"><tspan fill="#ffa657">Uptime:</tspan><tspan fill="#484f58"> ................................... </tspan><tspan fill="#79c0ff">Year 2</tspan></text>
+<text x="30" y="150" xml:space="preserve"><tspan fill="#3fb950" font-weight="bold">- Security Stack </tspan><tspan fill="#484f58">---------------------------------</tspan></text>
+<text x="30" y="172" xml:space="preserve"><tspan fill="#ffa657">Cloud:</tspan><tspan fill="#484f58"> .............................. </tspan><tspan fill="#79c0ff">AWS IAM, EC2</tspan></text>
+<text x="30" y="194" xml:space="preserve"><tspan fill="#ffa657">Linux:</tspan><tspan fill="#484f58"> ............... </tspan><tspan fill="#79c0ff">Hardening, permissions, ufw</tspan></text>
+<text x="30" y="216" xml:space="preserve"><tspan fill="#ffa657">Networking:</tspan><tspan fill="#484f58"> ......... </tspan><tspan fill="#79c0ff">TCP/IP, DNS, Wireshark, nmap</tspan></text>
+<text x="30" y="238" xml:space="preserve"><tspan fill="#ffa657">Web Security:</tspan><tspan fill="#484f58"> .............. </tspan><tspan fill="#79c0ff">XSS, SQLi, CSRF, IDOR</tspan></text>
+<text x="30" y="260" xml:space="preserve"><tspan fill="#ffa657">Virtualisation:</tspan><tspan fill="#484f58"> ....................... </tspan><tspan fill="#79c0ff">Proxmox VE</tspan></text>
+<text x="30" y="304" xml:space="preserve"><tspan fill="#ffa657">Certifications:</tspan><tspan fill="#484f58"> ............ </tspan><tspan fill="#79c0ff">AWS SAA (in progress)</tspan></text>
+<text x="30" y="326" xml:space="preserve"><tspan fill="#ffa657">Languages:</tspan><tspan fill="#484f58"> ................ </tspan><tspan fill="#79c0ff">Python, C++, Bash, SQL</tspan></text>
+<text x="30" y="348" xml:space="preserve"><tspan fill="#ffa657">Interests:</tspan><tspan fill="#484f58"> ............. </tspan><tspan fill="#79c0ff">Cloud Security, Homelabs,</tspan></text>
+<text x="30" y="370" xml:space="preserve"><tspan fill="#ffa657"></tspan><tspan fill="#484f58">                                  </tspan><tspan fill="#79c0ff">Coffee, Football</tspan></text>
+<text x="30" y="414" xml:space="preserve"><tspan fill="#3fb950" font-weight="bold">- Projects </tspan><tspan fill="#484f58">---------------------------------------</tspan></text>
+<text x="30" y="436" xml:space="preserve"><tspan fill="#ffa657">nimbus:</tspan><tspan fill="#484f58"> .......................... </tspan><tspan fill="#79c0ff">Proxmox homelab</tspan></text>
+<text x="30" y="458" xml:space="preserve"><tspan fill="#ffa657">bot-signalman:</tspan><tspan fill="#484f58"> ............... </tspan><tspan fill="#79c0ff">AI agent guardrails</tspan></text>
+<text x="30" y="480" xml:space="preserve"><tspan fill="#ffa657">aws-cloud-security:</tspan><tspan fill="#484f58"> ...... </tspan><tspan fill="#79c0ff">Secure AWS in Terraform</tspan></text>
+<text x="30" y="502" xml:space="preserve"><tspan fill="#ffa657">ad-purple-team:</tspan><tspan fill="#484f58"> ............... </tspan><tspan fill="#79c0ff">AD attack &amp; detect</tspan></text>
+<text x="30" y="524" xml:space="preserve"><tspan fill="#ffa657">computah:</tspan><tspan fill="#484f58"> ................... </tspan><tspan fill="#79c0ff">Gesture smart mirror</tspan></text>
+<text x="30" y="568" xml:space="preserve"><tspan fill="#3fb950" font-weight="bold">- Contact </tspan><tspan fill="#484f58">----------------------------------------</tspan></text>
+<text x="30" y="590" xml:space="preserve"><tspan fill="#ffa657">GitHub:</tspan><tspan fill="#484f58"> ................................. </tspan><tspan fill="#79c0ff">kianyans</tspan></text>
+<text x="30" y="612" xml:space="preserve"><tspan fill="#ffa657">LinkedIn:</tspan><tspan fill="#484f58"> ................ </tspan><tspan fill="#79c0ff">in/kian-yan-n-b03a0b3b4</tspan></text>
+</svg>
