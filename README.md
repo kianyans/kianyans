@@ -5,7 +5,7 @@
 
 ### Projects
 
-| Project | What it is |
+| Project | Description |
 |---|---|
 | [**nimbus**](https://github.com/kianyans/nimbus) | Proxmox homelab, built and hardened, with a live ESP32 status display |
 | **signalme** | AI agent for the homelab, with enforced and tested guardrails (to integrate AI while upholding security) |
