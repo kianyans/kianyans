@@ -13,4 +13,4 @@
 | **ad-purple-team** | Active Directory lab: attack, then detect |
 | **computah** | Gesture-controlled smart mirror |
 
-[LinkedIn](https://www.linkedin.com/in/kian-yan-n-b03a0b3b4/)
+[LinkedIn](https://www.linkedin.com/in/kianyans/)
