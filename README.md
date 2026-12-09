@@ -7,10 +7,10 @@
 
 | Project | What it is |
 |---|---|
-| [**nimbus**](https://github.com/kianyans/nimbus) | My Proxmox homelab, built and hardened from scratch, with a live ESP32 status display |
-| **signalme** | AI agent for the homelab, with enforced and tested guardrails |
-| **cloudi** | Secure AWS environment in Terraform, with policy-as-code checks |
-| **bletchley** | Active Directory lab: attack, then detect |
-| **wavelength** | Gesture-controlled smart mirror |
+| [**nimbus**](https://github.com/kianyans/nimbus) | Proxmox homelab, built and hardened, with a live ESP32 status display |
+| **signalme** | AI agent for the homelab, with enforced and tested guardrails (to integrate AI while upholding security) |
+| **cloudi** | Secure AWS environment in Terraform |
+| **bletchley** | Active Directory lab (performing attacks and defending within the sandbox) |
+| **wavelength** | Smart mirror controlled using gestures |
 
 [LinkedIn](https://www.linkedin.com/in/kianyans/)
