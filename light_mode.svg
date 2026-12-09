@@ -21,11 +21,11 @@
 <text x="524" y="144" xml:space="preserve"><tspan fill="#c2410c">Interests:</tspan><tspan fill="#c4c9d0"> ....... </tspan><tspan fill="#1d4ed8">Cloud Security, Homelabs,</tspan></text>
 <text x="524" y="166" xml:space="preserve"><tspan fill="#c2410c"></tspan><tspan fill="#c4c9d0">                            </tspan><tspan fill="#1d4ed8">Coffee, Football</tspan></text>
 <text x="524" y="210" xml:space="preserve"><tspan fill="#15803d" font-weight="bold">Projects </tspan><tspan fill="#c4c9d0">───────────────────────────────────</tspan></text>
-<text x="524" y="232" xml:space="preserve"><tspan fill="#c2410c">nimbus:</tspan><tspan fill="#c4c9d0"> .................... </tspan><tspan fill="#1d4ed8">Proxmox homelab</tspan></text>
-<text x="524" y="254" xml:space="preserve"><tspan fill="#c2410c">bot-signalman:</tspan><tspan fill="#c4c9d0"> ......... </tspan><tspan fill="#1d4ed8">AI agent guardrails</tspan></text>
-<text x="524" y="276" xml:space="preserve"><tspan fill="#c2410c">aws-cloud-security:</tspan><tspan fill="#c4c9d0"> .. </tspan><tspan fill="#1d4ed8">Secure AWS, Terraform</tspan></text>
-<text x="524" y="298" xml:space="preserve"><tspan fill="#c2410c">ad-purple-team:</tspan><tspan fill="#c4c9d0"> ......... </tspan><tspan fill="#1d4ed8">AD attack &amp; detect</tspan></text>
-<text x="524" y="320" xml:space="preserve"><tspan fill="#c2410c">computah:</tspan><tspan fill="#c4c9d0"> ............. </tspan><tspan fill="#1d4ed8">Gesture smart mirror</tspan></text>
+<text x="524" y="232" xml:space="preserve"><tspan fill="#c2410c">nimbus:</tspan><tspan fill="#c4c9d0"> ............... </tspan><tspan fill="#1d4ed8">Homelab + monitoring</tspan></text>
+<text x="524" y="254" xml:space="preserve"><tspan fill="#c2410c">signalme:</tspan><tspan fill="#c4c9d0"> .............. </tspan><tspan fill="#1d4ed8">AI agent guardrails</tspan></text>
+<text x="524" y="276" xml:space="preserve"><tspan fill="#c2410c">cloudi:</tspan><tspan fill="#c4c9d0"> ............ </tspan><tspan fill="#1d4ed8">Secure AWS in Terraform</tspan></text>
+<text x="524" y="298" xml:space="preserve"><tspan fill="#c2410c">bletchley:</tspan><tspan fill="#c4c9d0"> .............. </tspan><tspan fill="#1d4ed8">AD attack &amp; detect</tspan></text>
+<text x="524" y="320" xml:space="preserve"><tspan fill="#c2410c">wavelength:</tspan><tspan fill="#c4c9d0"> ........... </tspan><tspan fill="#1d4ed8">Gesture smart mirror</tspan></text>
 <line x1="36" y1="350" x2="924" y2="350" stroke="#e5e7eb"/>
 <text x="36.0" y="374" fill="#15803d" font-weight="bold" xml:space="preserve">Contact</text>
 <text x="97.1" y="374" fill="#c2410c" xml:space="preserve">   GitHub </text>
